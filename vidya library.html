@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Way to Success — Vidya Library</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+    :root{
+    --bg:#0f1724;
+    --card:#0b1220;
+    --accent:#7c3aed;
+    --accent-2:#06b6d4;
+    --muted:#94a3b8;
+    --glass: rgba(255,255,255,0.04);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;color:#e6eef8;background:linear-gradient(180deg,#071021 0%, #071733 60%);}
+    header{padding:28px 6%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo .mark{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;color:white;font-weight:700;box-shadow:0 8px 24px rgba(124,58,237,0.18)}
+    .logo h1{margin:0;font-size:18px;letter-spacing:0.4px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:500}
+    nav a.cta{background:linear-gradient(90deg,var(--accent),var(--accent-2));padding:10px 16px;border-radius:10px;color:white}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center;padding:12px 6% 48px}
+    .hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:18px;padding:36px;box-shadow:0 12px 40px rgba(2,6,23,0.6);backdrop-filter: blur(6px)}
+    .eyebrow{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--glass);color:var(--accent);font-weight:600;font-size:13px;margin-bottom:14px}
+    .hero h2{margin:4px 0 8px;font-size:34px;line-height:1.05;color:#fff}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .stats{display:flex;gap:18px;margin-top:18px}
+    .stat{background:rgba(255,255,255,0.03);padding:12px;border-radius:12px;min-width:110px;text-align:center}
+    .stat h3{margin:0;color:white}
+    .stat p{margin:6px 0 0;color:var(--muted);font-size:13px}
+
+    .card-side{padding:28px;border-radius:16px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));box-shadow:0 8px 30px rgba(2,6,23,0.45)}
+    .owner{display:flex;gap:14px;align-items:center}
+    .owner .avatar{width:56px;height:56px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,var(--accent),var(--accent-2));color:white;font-weight:700}
+    .owner p{margin:0}
+    .resources{display:grid;grid-template-columns:1fr;gap:8px;margin-top:18px}
+    .resource{padding:10px;border-radius:10px;background:rgba(255,255,255,0.02);font-weight:600}
+
+    section{padding:38px 6%;}
+    .grid-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}
+    .feature{background:linear-gradient(180deg,#071427 0%, #071733 80%);padding:20px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .feature h4{margin:0 0 8px}
+    .hours{padding:18px;border-radius:12px;background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));}
+
+    .cta-row{display:flex;gap:12px;margin-top:18px}
+    .btn{padding:12px 16px;border-radius:12px;border:0;font-weight:700;cursor:pointer}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:white}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    footer{padding:28px 6%;display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(255,255,255,0.03);color:var(--muted)}
+
+    /* responsive */
+    @media (max-width:980px){
+    .hero{grid-template-columns:1fr;}
+    .grid-3{grid-template-columns:1fr}
+    .resources{grid-template-columns:1fr}
+    }
+
+    @media (max-width:480px){
+    header{padding:18px}
+    .hero h2{font-size:26px}
+    .logo h1{font-size:16px}
+    }
+
+    /* subtle animations */
+    .floating{animation:float 6s ease-in-out infinite}
+    @keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-8px)}100%{transform:translateY(0)}}
+</style>
+</head>
+<body>
+    <header>
+    <div class="logo">
+    <div class="mark">V</div>
+    <div>
+        <h1>Vidya Library</h1>
+        <div style="font-size:12px;color:var(--muted)">Way to Success</div>
+    </div>
+    </div>
+    <nav>
+    <a href="#about">About</a>
+    <a href="#facilities">Facilities</a>
+    <a href="#hours">Hours</a>
+    <a href="#contact" class="cta">Visit / Join</a>
+    </nav>
+    </header>
+
+    <main>
+    <div class="hero" id="home">
+    <div class="hero-card">
+        <span class="eyebrow">Self Study Centre</span>
+        <h2>Vidya Library — "Way to Success"</h2>
+        <p>Welcome to Vidya Library, a calm, focused space owned and run by <strong>Suraj Kumar</strong>. We provide books, study tables, free Wi‑Fi, and mentorship corners to help you prepare for exams and build deep learning habits.</p>
+
+        <div class="stats">
+        <div class="stat">
+            <h3>Daily Newspaper</h3>
+            <p>Books & Journals</p>
+        </div>
+        <div class="stat">
+            <h3>200+</h3>
+            <p>Total Seats</p>
+        </div>
+        <div class="stat">
+            <h3>10+</h3>
+            <p>Study Clubs</p>
+        </div>
+        </div>
+
+        <div class="cta-row">
+        <button class="btn btn-primary">Become a Member</button>
+        <button class="btn btn-ghost">Browse Catalog</button>
+        </div>
+    </div>
+
+    <aside class="card-side floating">
+        <div class="owner">
+        <div class="avatar">S</div>
+        <div>
+            <p style="margin:0;font-weight:700;color:#fff">Owner — Suraj Kumar</p>
+            <p style="margin:6px 0 0;color:var(--muted);font-size:13px">Founder & Chief Mentor</p>
+        </div>
+        </div>
+
+        
+        <div style="margin-top:18px;font-size:13px;color:var(--muted)">Address: Near SKMV College, Fatuha, Patna — 803201 <br>
+        <a href="https://share.google/Vk0OANWlbZtNS4DDE" target="_blank" style="color:var(--accent-2);text-decoration:underline">📍 View on Map</a></div>
+    </aside>
+    </div>
+
+    <section id="about">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap">
+        <div style="flex:1;min-width:260px">
+        <h3>About Vidya Library</h3>
+        <p style="color:var(--muted);">Vidya Library is a neighbourhood self-study centre focused on providing students with a distraction-free environment, curated resources, and mentorship. Our mission is to create an accessible "way to success" for learners of all ages.</p>
+        <p style="margin-top:10px"><strong>Facilities:</strong> Fixed seat system, fully air-conditioned study rooms, CCTV security, Wi-Fi, peaceful study environment, newspapers in Hindi & English, and more.</p>
+        </div>
+        <div style="width:340px;min-width:220px">
+        <div class="hours" id="hours">
+            <h4>Opening Hours</h4>
+            <p style="margin:6px 0 0;color:var(--muted)">Mon — Sat: 8:00 AM — 9:00 PM<br>Sun: 9:00 AM — 6:00 PM</p>
+        </div>
+        </div>
+        </div>
+    </section>
+
+    <section id="facilities">
+        <h3>Our Facilities</h3>
+        <ul style="color:var(--muted);margin-top:12px;line-height:1.8">
+        <li>Fixed Seat For Every Student</li>
+        <li>Minimum Fee</li>
+        <li>Fully (A/C) Study Room</li>
+        <li>High Speed Wi-Fi Internet</li>
+        <li>CCTV Camera</li>
+        <li>Hot & Cold Water</li>
+        <li>Comfortable Seat</li>
+        <li>Peaceful Environment</li>
+        <li>Hindi & English Newspaper</li>
+        </ul>
+    </section>
+
+    <section id="resources">
+        <h3>What you'll find</h3>
+        <div class="grid-3" style="margin-top:16px">
+        <div class="feature">
+            <h4>Books & Reference</h4>
+            <p style="color:var(--muted)">Extensive collection for school, competitive exams, and self-improvement.</p>
+        </div>
+        <div class="feature">
+            <h4>Study Programs</h4>
+            <p style="color:var(--muted)">Weekend workshops, study clubs, and mentor-led sessions to build discipline.</p>
+        </div>
+        <div class="feature">
+            <h4>Digital Access</h4>
+            <p style="color:var(--muted)">E-books, research databases and quiet computer stations for research.</p>
+        </div>
+        </div>
+    </section>
+
+    <section id="membership">
+        <h3>Membership Plans</h3>
+        <div style="display:flex;gap:16px;margin-top:14px;flex-wrap:wrap">
+        <div class="feature" style="flex:1;min-width:220px">
+            <h4>Student</h4>
+            <p style="color:var(--muted)">Monthly plan — access to all study zones + 10 hours printing.</p>
+        </div>
+        <div class="feature" style="flex:1;min-width:220px">
+            <h4>Professional</h4>
+            <p style="color:var(--muted)">Quarterly plan — locker + extended hours.</p>
+        </div>
+        <div class="feature" style="flex:1;min-width:220px">
+            <h4>Annual</h4>
+            <p style="color:var(--muted)">Best value — unlimited access + invites to events.</p>
+        </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h3>Contact & Visit</h3>
+        <div style="display:flex;gap:24px;flex-wrap:wrap;margin-top:12px">
+        <form style="flex:1;min-width:260px;background:rgba(255,255,255,0.02);padding:18px;border-radius:12px">
+                    <label style="display:block;margin-bottom:8px;color:var(--muted)">Name</label>
+            <input type="text" placeholder="Your name" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:#fff;margin-bottom:12px">
+            <label style="display:block;margin-bottom:8px;color:var(--muted)">Message</label>
+            <textarea placeholder="How can we help?" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:#fff;height:100px"></textarea>
+            <div style="margin-top:10px"><button class="btn btn-primary">Send Message</button></div>
+        </form>
+
+        <div style="width:320px;min-width:220px">
+            <div class="feature">
+            <h4>Reach us</h4>
+            <p style="color:var(--muted)">Phone: +91 8271857570<br>Email: vidya@example.com</p>
+            <h4 style="margin-top:10px">Address</h4>
+            <p style="color:var(--muted)">Near SKMV College, Fatuha, Patna — 803201 <br>
+                    <a href="https://share.google/Vk0OANWlbZtNS4DDE" target="_blank" style="color:var(--accent-2);text-decoration:underline">📍 View on Map</a>
+            </p>
+            </div>
+        </div>
+        </div>
+    </section>
+    </main>
+
+    <footer>
+    <div>© <strong>Vidya Library</strong> — Owner: Suraj Kumar</div>
+    <div style="font-size:13px;color:var(--muted)">Built with care • Way to Success</div>
+    </footer>
+</body>
+</html>
